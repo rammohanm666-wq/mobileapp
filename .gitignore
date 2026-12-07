@@ -1,0 +1,39 @@
+﻿# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Expo
+.expo/
+**/.expo/
+
+# Build output
+dist/
+build/
+web-build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+
+# Private keys and certificates
+*.pem
+*.key
+
+# Local database files and backups
+*.dump
+*.backup
+
+# Backup dependencies
+**/app-node_modules-backup/
